@@ -1,0 +1,9 @@
+name: sample-javascript
+
+outputs:
+  message:
+    description: 'アクション実行結果のメッセージ'
+
+runs: 
+  using: node20
+  main: 'dist/main/index.js'

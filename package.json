@@ -1,0 +1,10 @@
+{
+  "name": "sample-javascript",
+  "version": "0.1",
+  "description": "javascript actionの雛形",
+  "scripts": {
+    "build": "tsc",
+    "package": "npm run build && ncc build src/main.ts -o dist/main",
+    
+  }
+}
